@@ -10,6 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/modjaid)
 [![GitHub](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Modjaid)
 [![YouTube](https://img.shields.io/badge/My_Projects-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLLX4vcb6HGRvlc5eDOX56yYNU6u0-y7kf)
+[![NoteAgent](https://img.shields.io/badge/NoteAgent-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Modjaid/NoteAgent)
 
 📍 San Francisco, California, United States
 
@@ -24,6 +25,7 @@ Backend developer with **5+ years of experience** in .NET and microservices arch
 Also an experienced Unity 3D developer — published games on Play Market, launched a Kickstarter campaign, and led cross-functional teams.
 
 - 🔭 Currently working on **[AIMyrtana](https://github.com/Modjaid/AIMyrtana)** — auto-deploy platform for AI agents and websites
+- 📝 Building **[NoteAgent](https://github.com/Modjaid/NoteAgent)** — Telegram note bot with Docker-isolated runtime, Git-backed storage, and Google ADK agent (indexing, slash commands, RAG)
 - 🚀 Launched **[CyberCluck](https://www.kickstarter.com/projects/2115012025/cybercluck-infinite-runner-endless-exploration)** — an indie infinite runner on Kickstarter
 - 💬 Ask me about **.NET, C#, microservices, SQL, API design, or Unity 3D**
 
@@ -60,6 +62,8 @@ Also an experienced Unity 3D developer — published games on Play Market, launc
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
@@ -99,6 +103,7 @@ Also an experienced Unity 3D developer — published games on Play Market, launc
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [**AIMyrtana**](https://github.com/Modjaid/AIMyrtana) | Auto-deploy platform for AI agents & websites | `.NET` `AI` `DevOps` |
+| [**NoteAgent**](https://github.com/Modjaid/NoteAgent) | Personal Telegram notes in Git: daily capture, ADK agent dialogs, custom slash commands, per-instance Docker + RAG | `Python` `ADK` `Docker` `Telegram` `Git` |
 | [**CyberCluck**](https://www.kickstarter.com/projects/2115012025/cybercluck-infinite-runner-endless-exploration) | Indie infinite runner — Kickstarter · Play Market · S3 AWS asset delivery | `Unity 3D` `AWS` |
 | [**Dev Playlist**](https://www.youtube.com/playlist?list=PLLX4vcb6HGRvlc5eDOX56yYNU6u0-y7kf) | Video showcase of my personal builds | `YouTube` |
 
