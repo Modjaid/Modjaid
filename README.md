@@ -113,8 +113,10 @@ Also an experienced Unity 3D developer — published games on Play Market, launc
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Modjaid&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Modjaid&layout=compact&theme=github_dark"/>
+<a href="https://github.com/Modjaid#year-list-container"><img height="180" alt="GitHub activity statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Modjaid&amp;theme=github_dark"/></a>
+<a href="https://github.com/Modjaid?tab=repositories"><img height="180" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Modjaid&amp;theme=github_dark"/></a>
+
+[View contributions](https://github.com/Modjaid#year-list-container) · [Browse public repositories](https://github.com/Modjaid?tab=repositories)
 
 </div>
 
